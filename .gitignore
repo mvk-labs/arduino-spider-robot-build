@@ -1,0 +1,19 @@
+# OS / IDE / Archive cleanup
+desktop.ini
+Thumbs.db
+.DS_Store
+.vscode/
+.idea/
+
+# Third-party binary dumps / large printouts (linked in README instead)
+*.pdf
+*.apk
+*.zip
+
+# Android build outputs & local signing keys (APK goes in GitHub Releases)
+android_app/build/
+*.jks
+*.keystore
+*.idsig
+*.class
+*.dex
